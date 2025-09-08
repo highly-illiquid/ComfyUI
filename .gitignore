@@ -1,5 +1,8 @@
 __pycache__/
 *.py[cod]
+*.pyc
+*.pyo
+*.pyd
 /output/
 /input/
 !/input/example.png
@@ -24,3 +27,15 @@ web_custom_versions/
 openapi.yaml
 filtered-openapi.yaml
 uv.lock
+
+# Model files
+*.safetensors
+*.pt
+*.ckpt
+*.bin
+*.onnx
+*.onnx_data
+*.pth
+
+# LUT files
+*.lut
