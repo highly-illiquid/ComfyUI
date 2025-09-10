@@ -71,13 +71,16 @@ fi
 # --- Install Gemini CLI ---
 if ! command -v npm &> /dev/null
 then
-    echo "Warning: npm is not installed. Cannot install Gemini CLI."
-    echo "Please install Node.js and npm to enable Gemini CLI installation."
-else
-    echo "Installing Gemini CLI..."
-    npm install -g @google/gemini-cli
-    echo "Gemini CLI installed. You can now use the 'gemini' command."
+    echo "npm not found. Installing Node.js and npm..."
+    sudo apt-get update
+    sudo apt-get install -y nodejs npm
+    echo "Node.js and npm installed."
 fi
+
+echo "Installing Gemini CLI..."
+npm install -g @google/gemini-cli
+echo "Gemini CLI installed. You can now use the 'gemini' command."
+
 
 # --- Finalization ---
 echo "----------------------------------------"
